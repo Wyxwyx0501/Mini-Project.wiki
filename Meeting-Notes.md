@@ -14,7 +14,3 @@
 - Requirements gathering: We discussed using questionnaires and brainstorming to better understand users’ needs and refine the project requirements. 
 - Technical approach: We discussed using Kotlin and Ktor for the backend, with the system demonstrated on a mobile phone and the server running on a computer. The frontend technology is still to be confirmed. 
 - Learning tasks: We identified Kotlin, Ktor, Git, HTTP, and unit testing as relevant topics to learn for the project. 
-
-### Next Steps
-- [Name]: [Task]
-- [Name]: [Task]
