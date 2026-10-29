@@ -1,3 +1,13 @@
+## Meeting 02 — 2026-10-29
+
+- Attendees: Yuchen Li, Jiawen Wan, Yuxin Wei, Yi Zhao 
+- Recorded by: Jiawen Wan
+
+### Meeting Objectives
+- Discuss and modify the backlog table
+- Adjust team members' responsibilities
+- 
+
 ## Meeting 01 — 2026-10-21
 
 - Attendees: Yuchen Li, Jiawen Wan, Yuxin Wei, Yi Zhao 
