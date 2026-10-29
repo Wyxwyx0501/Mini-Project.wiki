@@ -9,8 +9,11 @@
 - Clarify what information team members should share
 
 ### Meeting Summary
-- Members' responsibilities: After our discussion, we decide to assign the database work to Student D.
-- 
+- We reviewed the task allocation and assigned responsibility for data storage to Member D, in addition to integration and documentation.
+- Member D will coordinate with Member A on data structures and data access methods used by the backend.
+- We created an initial backlog table containing 16 items covering participant, organiser, reviewer, administrator, and system requirements.
+- Each backlog item includes an ID, description, requirement type, priority, and size estimate.
+- The backlog will be refined as requirements become clearer and development progresses.
 
 ## Meeting 01 — 2026-10-21
 
