@@ -6,6 +6,10 @@
 ### Meeting Objectives
 - Discuss and modify the backlog table
 - Adjust team members' responsibilities
+- Clarify what information team members should share
+
+### Meeting Summary
+- Members' responsibilities: After our discussion, we decide to assign the database work to Student D.
 - 
 
 ## Meeting 01 — 2026-10-21
