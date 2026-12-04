@@ -3,11 +3,13 @@
 ## Team Members
 
 | Member | Role | Main Responsibilities |
-|---|---|---|
-| YuXin Wei | A — Backend Developer | Develop backend APIs using Kotlin and Ktor, implement application logic, manage CSV/TXT data storage, and handle activity approval status. |
-| Yuchen Li | B — Frontend Developer | Build the user interface, implement QR code display and scanning, and connect the frontend to backend APIs. |
-| Yi Zhao | C — Tester | Design and maintain test cases, write unit and API tests, check features against requirements, and report bugs. |
-| Jiawen Wan | D — Integration and Documentation | Connect the frontend and backend, configure network access and server addresses, document startup procedures, and maintain the Wiki and meeting records. |
+| --- | --- | --- |
+| YuXin Wei | A — Backend Developer | Develop backend APIs and application logic; provide activity, registration, and status data needed by the frontend. Work with B on frontend–backend integration. |
+| Yuchen Li | B — Frontend Developer | Develop the main Flutter user interface and connect it to backend APIs. Work with A on frontend–backend integration. |
+| Yi Zhao | C — Tester | Prepare test cases, test features against requirements, and report bugs. Test the QR code and reminder pull requests before merge and retest after integration. |
+| Jiawen Wan | D — QR Codes, Activity Reminders and Documentation | Implement activity QR codes and participant in-app reminders; maintain the project Wiki and meeting records. |
+
+The responsibilities were updated on 4 December 2026. A and B now lead frontend–backend integration; D is responsible for QR codes and activity reminders.
 
 ## Shared Responsibilities
 
